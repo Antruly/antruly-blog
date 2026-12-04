@@ -44,11 +44,12 @@ export const homeCarouselConfig: HomeCarouselConfig = {
 		title: "项目",
 		icon: "material-symbols:rocket-launch",
 		href: "/projects/",
-		// 与 featuredProjectMinOrder 配套：order >= 50 的项目目前正好 8 个
-		// （置顶三件套 libuvcpp / uvp / uvp-templates，加上 desk2onvif、fsrec、
-		// vlibuv、fms-service、image-compress）。上限比这个数小，排在后面的
-		// 项目就会被静默挤掉，和「精选」的定义对不上。
-		maxItems: 8,
+		// 与 featuredProjectMinOrder 配套：order >= 50 的项目现在正好 13 个
+		// （置顶三件套 libuvcpp / uvp / uvp-templates，加上 uvscope、uvnvr、
+		// molink、desk2onvif、fsrec、vlibuv、fms-service、image-compress、
+		// molink-server、mymd）。上限比这个数小，排在后面的项目就会被静默挤掉，
+		// 和「精选」的定义对不上。
+		maxItems: 13,
 		// 设为 0：项目卡片里有链接按钮，自动轮播会让人点不中
 		interval: 0,
 	},
