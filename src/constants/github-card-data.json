@@ -4,7 +4,7 @@
 		"language": "C++",
 		"avatarUrl": "https://avatars.githubusercontent.com/u/61441059?v=4",
 		"license": "NOASSERTION",
-		"stars": 2
+		"stars": 7
 	},
 	"antruly/fms-service": {
 		"description": "FMS (FileService) 是一个**自托管的文件管理服务**，提供端到端加密、文件分享、WebDAV 访问和 Android App。",
@@ -53,11 +53,39 @@
 		"language": "C++",
 		"avatarUrl": "https://avatars.githubusercontent.com/u/61441059?v=4",
 		"license": "MIT",
-		"stars": 16
+		"stars": 19
+	},
+	"antruly/molink": {
+		"description": "Web-first cross-platform remote desktop: C++/libuvcpp core + native WebView shells",
+		"language": "C++",
+		"avatarUrl": "https://avatars.githubusercontent.com/u/61441059?v=4",
+		"license": "MIT",
+		"stars": 3
+	},
+	"antruly/molink-server": {
+		"description": "moLink 的设备目录与管理服务：独立版本线（v*），SQLite/PostgreSQL、管理控制台、域组码与三平台安装包",
+		"language": "C++",
+		"avatarUrl": "https://avatars.githubusercontent.com/u/61441059?v=4",
+		"license": "MIT",
+		"stars": 0
+	},
+	"antruly/mymd": {
+		"description": "MyMD - 本机媒体工作台：视频/照片浏览与轻量编辑，加密保险箱与备份迁移 (Android, Kotlin+Compose)",
+		"language": "Kotlin",
+		"avatarUrl": "https://avatars.githubusercontent.com/u/61441059?v=4",
+		"license": "AGPL-3.0",
+		"stars": 0
 	},
 	"antruly/mysqlsyncmonitor": {
 		"description": "mysql 主备服务检查工具，断开或出现同步异常预警等功能",
 		"language": "C",
+		"avatarUrl": "https://avatars.githubusercontent.com/u/61441059?v=4",
+		"license": "MIT",
+		"stars": 0
+	},
+	"antruly/uvnvr": {
+		"description": "UvNVR — open-source software NVR: ONVIF/RTSP, recording, playback, RTSP out, built on libuvcpp + Vue 3",
+		"language": "C++",
 		"avatarUrl": "https://avatars.githubusercontent.com/u/61441059?v=4",
 		"license": "MIT",
 		"stars": 0
@@ -67,14 +95,21 @@
 		"language": "TypeScript",
 		"avatarUrl": "https://avatars.githubusercontent.com/u/61441059?v=4",
 		"license": "MIT",
-		"stars": 2
+		"stars": 4
 	},
 	"antruly/uvp-templates": {
 		"description": "The official uvp template registry: standard uvp.template/1 packages, a deterministic index, and reviewable, checked submissions.",
 		"language": "JavaScript",
 		"avatarUrl": "https://avatars.githubusercontent.com/u/61441059?v=4",
 		"license": "MIT",
-		"stars": 0
+		"stars": 2
+	},
+	"antruly/uvscope": {
+		"description": "A libuvcpp-powered multi-protocol web debugging workbench and gateway",
+		"language": "C++",
+		"avatarUrl": "https://avatars.githubusercontent.com/u/61441059?v=4",
+		"license": "MIT",
+		"stars": 2
 	},
 	"antruly/vlibuv": {
 		"description": "libuv 的c++ 扩展库",
