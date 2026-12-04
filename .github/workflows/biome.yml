@@ -12,9 +12,28 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
-      - name: Setup Biome
-        uses: biomejs/setup-biome@f382a98e582959e6aaac8e5f8b17b31749018780 # v2.5.0
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@a7487c7e89a18df4991f7f222e4898a00d66ddda # v4.1.0
         with:
-          version: latest
+          run_install: false
+
+      - name: Setup Node.js
+        uses: actions/setup-node@cdca7365b2dadb8aad0a33bc7601856ffabcc48e # v4.3.0
+        with:
+          node-version: 24
+          cache: pnpm
+
+      # 用仓库自己锁定的 @biomejs/biome（package.json + pnpm-lock.yaml），
+      # 不再用 setup-biome 的 "latest"。
+      #
+      # 原因：2.6 改了 Markdown frontmatter 的格式化规则（列表缩进、空行），
+      # 于是 CI 在某个周一自动升级到 2.6.10 之后，47 个既有文件全部报
+      # "File content differs from formatting output"，而本地锁定的 2.5.x
+      # 跑 `pnpm lint` 是干净的。版本跟着 lockfile 走，本地和 CI 才可能一致；
+      # 要升级 Biome 就升级依赖，改一处即全局生效。
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
       - name: Run Biome
-        run: biome ci ./src --reporter=github
+        run: pnpm exec biome ci ./src --reporter=github
